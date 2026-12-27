@@ -11,6 +11,8 @@ dependencies = [
     "ipykernel>=7.4.0",
     "jupyter>=1.1.1",
     "pandas>=3.1.2",
+    "pyarrow>=27.0.0",
+    "pydantic>=2.14.4",
 ]
 
 [project.scripts]
